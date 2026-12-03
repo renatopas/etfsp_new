@@ -51,3 +51,7 @@ do site.
 As ISSUES 023 a 030 formam a modernização da interface. Ordem sugerida: 023 →
 024 → 025, depois 026 a 030 em qualquer ordem, respeitando a dependência da 028
 em relação à 027.
+
+## Issues concluídas
+
+- [ISSUE-031 — Facilitar o acesso ao guia de administração de ex-alunos](./ISSUE-031-link-guia-admin-exalunos.md)

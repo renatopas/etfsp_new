@@ -7,6 +7,7 @@ Site de ex-alunos da antiga ETFSP.
 - [Trabalho local e no Codex Cloud](docs/codex-cloud.md)
 - [Redesign responsivo da interface](docs/redesign/README.md)
 - [Implantação com Docker, Caddy e Umami](deploy/README.md)
+- [Administração de ex-alunos — buscar, consultar, desativar e reativar](deploy/README.md#administração-eventual-de-ex-alunos)
 - [Issues de planejamento](docs/issues/README.md)
 
 ## Requisitos
